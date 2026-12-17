@@ -1,0 +1,5 @@
+# ≈ ignorar node_modules en Nest
+venv/
+.venv/
+__pycache__/
+.env

@@ -1,0 +1,3 @@
+# Dependencias del proyecto (≈ "dependencies" de package.json)
+# Instalar:  pip install -r requirements.txt
+fastapi[standard]==0.168.1
